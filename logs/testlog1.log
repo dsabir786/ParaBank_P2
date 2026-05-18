@@ -1,0 +1,600 @@
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--890957836\testng-customsuite.xml
+
+2026-05-18 12:35:12 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@20a14b55: 100 ms
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@665df3c6: 27 ms
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@607fbe09: 23 ms
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@57fd91c9: 12 ms
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@73163d48: 9 ms
+2026-05-18 12:35:12 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@58c34bb3: 0 ms
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--1796382556\testng-customsuite.xml
+
+2026-05-18 12:36:45 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@20a14b55: 121 ms
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@665df3c6: 32 ms
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@607fbe09: 18 ms
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@57fd91c9: 10 ms
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@73163d48: 9 ms
+2026-05-18 12:36:45 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@58c34bb3: 0 ms
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:37:52 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--1523302782\testng-customsuite.xml
+
+2026-05-18 12:37:52 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-18 12:37:55 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@7c8326a4: 212 ms
+2026-05-18 12:37:55 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@36bc415e: 29 ms
+2026-05-18 12:37:55 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@2b87581: 16 ms
+2026-05-18 12:37:55 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@27068a50: 13 ms
+2026-05-18 12:37:55 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e52fb3e: 15 ms
+2026-05-18 12:37:55 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@16fe9c29: 1 ms
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:41:35 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse-1118873540\testng-customsuite.xml
+
+2026-05-18 12:41:35 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-05-18 12:41:37 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@77128dab: 213 ms
+2026-05-18 12:41:38 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@6a74d228: 27 ms
+2026-05-18 12:41:38 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@66434cc8: 31 ms
+2026-05-18 12:41:38 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@68e62ca4: 32 ms
+2026-05-18 12:41:38 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@16fe9c29: 16 ms
+2026-05-18 12:41:38 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3e9803c2: 0 ms
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 6 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:42:30 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--1042753050\testng-customsuite.xml
+
+2026-05-18 12:42:30 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+2026-05-18 12:42:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@7c8326a4: 239 ms
+2026-05-18 12:42:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@36bc415e: 65 ms
+2026-05-18 12:42:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@2b87581: 48 ms
+2026-05-18 12:42:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@27068a50: 16 ms
+2026-05-18 12:42:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e52fb3e: 32 ms
+2026-05-18 12:42:33 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@16fe9c29: 0 ms
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 13 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 12 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:43:50 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--1509698653\testng-customsuite.xml
+
+2026-05-18 12:43:50 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-05-18 12:43:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@7c8326a4: 201 ms
+2026-05-18 12:43:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@36bc415e: 44 ms
+2026-05-18 12:43:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@2b87581: 38 ms
+2026-05-18 12:43:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@27068a50: 29 ms
+2026-05-18 12:43:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e52fb3e: 17 ms
+2026-05-18 12:43:53 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@16fe9c29: 0 ms
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 9 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:45:11 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--931719317\testng-customsuite.xml
+
+2026-05-18 12:45:11 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-18 12:45:13 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@77128dab: 198 ms
+2026-05-18 12:45:13 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@6a74d228: 47 ms
+2026-05-18 12:45:13 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@66434cc8: 26 ms
+2026-05-18 12:45:13 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@68e62ca4: 17 ms
+2026-05-18 12:45:13 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@16fe9c29: 18 ms
+2026-05-18 12:45:13 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3e9803c2: 0 ms
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:20 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--2067283531\testng-customsuite.xml
+
+2026-05-18 12:52:20 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-18 12:52:21 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 88 ms
+2026-05-18 12:52:21 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 23 ms
+2026-05-18 12:52:21 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 15 ms
+2026-05-18 12:52:21 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 15 ms
+2026-05-18 12:52:21 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 12 ms
+2026-05-18 12:52:21 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 9 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:52:41 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--1521462760\testng-customsuite.xml
+
+2026-05-18 12:52:41 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-05-18 12:52:42 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 87 ms
+2026-05-18 12:52:42 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 28 ms
+2026-05-18 12:52:42 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 16 ms
+2026-05-18 12:52:42 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 13 ms
+2026-05-18 12:52:42 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 11 ms
+2026-05-18 12:52:42 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 11 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse-1146614332\testng-customsuite.xml
+
+2026-05-18 12:55:43 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 77 ms
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 14 ms
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 12 ms
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 12 ms
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 9 ms
+2026-05-18 12:55:43 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 12 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse-405601630\testng-customsuite.xml
+
+2026-05-18 12:58:28 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 2 ms.
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 75 ms
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 15 ms
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 12 ms
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 10 ms
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 8 ms
+2026-05-18 12:58:28 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 14 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse-1991829400\testng-customsuite.xml
+
+2026-05-18 12:59:23 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 4 ms.
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 88 ms
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 24 ms
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 15 ms
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 9 ms
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 9 ms
+2026-05-18 12:59:23 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 7 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 15 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 13:05:31 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--2108435587\testng-customsuite.xml
+
+2026-05-18 13:05:31 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2026-05-18 13:05:32 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 82 ms
+2026-05-18 13:05:32 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 17 ms
+2026-05-18 13:05:32 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 14 ms
+2026-05-18 13:05:32 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 13 ms
+2026-05-18 13:05:32 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 10 ms
+2026-05-18 13:05:32 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:06:57 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse--971797035\testng-customsuite.xml
+
+2026-05-18 13:06:57 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 5 ms.
+2026-05-18 13:06:58 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 77 ms
+2026-05-18 13:06:58 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 23 ms
+2026-05-18 13:06:58 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 13 ms
+2026-05-18 13:06:58 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 13 ms
+2026-05-18 13:06:58 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 8 ms
+2026-05-18 13:06:58 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 11 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 8 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Shabir khan\AppData\Local\Temp\testng-eclipse-299750462\testng-customsuite.xml
+
+2026-05-18 13:13:15 INFO  Utils:112 - [Utils] DynamicGraphHelper.createDynamicGraph() took 3 ms.
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.jq.Main@674658f7: 102 ms
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.FailedReporter@2a3c96e3: 21 ms
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.XMLReporter@4ee37ca3: 13 ms
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@e077866: 8 ms
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@2e11485: 9 ms
+2026-05-18 13:13:15 INFO  Utils:112 - [TestNG] Time taken by org.testng.internal.ExitCodeListener@60dce7ea: 0 ms
